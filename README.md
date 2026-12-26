@@ -30,15 +30,3 @@ Database	SQLite (better-sqlite3)
 Auth	JWT (jsonwebtoken), bcryptjs for password hashing
 Payments	eSewa ePay v2 (HMAC-SHA256 signed transactions)
 
-Running it locally
-bash
-# backend
-cd backend
-cp .env.example .env
-npm install
-npm run dev        # → http://localhost:4000
-
-# frontend (new terminal)
-cd frontend
-npm install
-npm run dev         # → http://localhost:5173
